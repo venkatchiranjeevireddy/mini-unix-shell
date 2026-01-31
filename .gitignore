@@ -1,0 +1,27 @@
+# Build outputs
+shell
+*.o
+*.a
+*.so
+
+# Plan and features (internal docs, do not push)
+PLAN.md
+FEATURES.md
+
+# Test / temp files
+out.txt
+t.txt
+
+# History (user-specific)
+.shell_history
+
+# Editor / OS
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Debug
+core
+core.*
+*.core
