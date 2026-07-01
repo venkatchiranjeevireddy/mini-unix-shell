@@ -467,17 +467,6 @@ echo $?   # expect 0 — zero warnings, zero errors
 
 ---
 
-## 📄 Resume / Portfolio
-
-**Worth adding?** Yes — a POSIX shell in C demonstrates real systems programming and direct use of Unix APIs, not just application-level code.
-
-**Suggested bullets:**
-
-- Implemented a POSIX-style shell in C with command execution, pipes, I/O redirection, and job control.
-- Used `fork`/`exec`/`waitpid`, `pipe`/`dup2`, `sigaction`, and file descriptors; built-ins: `cd`, `exit`, `jobs`, `fg`, `bg`, `history`.
-- Compiled with `-Wall -Wextra -Werror`; persistent history and command sequencing (`;`); no zombie processes.
-
----
 
 ## 📄 License
 
